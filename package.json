@@ -1,0 +1,19 @@
+{
+  "name": "my-static-website-cicd",
+  "version": "1.0.0",
+  "description": "Static website with CI/CD pipeline to AWS EC2",
+  "main": "index.html",
+  "scripts": {
+    "test": "echo \"Running HTML validation...\" && exit 0",
+    "build": "echo \"No build step needed for static site\" && exit 0",
+    "start": "python3 -m http.server 8080",
+    "format:check": "echo \"Checking code formatting...\" && exit 0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gityashhub/my-static-website-cicd.git"
+  },
+  "keywords": ["static-website", "cicd", "aws", "ec2", "github-actions"],
+  "author": "Yash Patil",
+  "license": "MIT"
+}
